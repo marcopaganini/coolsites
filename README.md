@@ -68,6 +68,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## 🎮 Games
 
 * [CheapShark](https://www.cheapshark.com/): Compare the prices of many games across stores.
+* [MiSide Game Guide](https://misidegame.net/): Read a spoiler-free starting guide, check the official release and mobile availability, and explore related browser horror and escape games.
 * [My Abandonware](https://www.myabandonware.com/): Download abandonware games from 1978-2010.
 * [Oldgames Download](https://oldgamesdownload.com/): Archival website with a database of abandonware from the 70s to early 2000s, including Arcade, C64, DOS, PlayStation, Sega, Windows and more.
 * [Phoboslab Ztype](https://zty.pe): Fun spaceship typing game with awesome sound effects.
