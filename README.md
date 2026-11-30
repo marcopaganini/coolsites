@@ -88,6 +88,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
   * [Pexels](https://www.pexels.com/)
   * [Pixabay](https://pixabay.com)
   * [Unsplash](https://unsplash.com/)
+* [OCRMind](https://ocrmind.com/): Read text from images locally in the browser, correct the result, and export TXT, Word, or Markdown. Free, no account or image upload.
 * [Online OCR](https://www.onlineocr.net/): Free online OCR service.
 * [Online PNG Tools](https://onlinepngtools.com/): Large number of tools to manipulate your PNGs online.
 * [Photopea](https://www.photopea.com/): Feature rich, free, online image editor (see also [Pixlr](https://pixlr.com/)).
