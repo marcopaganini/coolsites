@@ -58,6 +58,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [DeepL](https://www.deepl.com/translator): Translate between many different languages.
 * [Etymonline](https://www.etymonline.com/): Find the origins of a word with this comprehensive and free English etymology dictionary.
 * [Reverse dictionary](https://www.onelook.com/reverse-dictionary.shtml): Enter a word, phrase, description, or pattern to find related words.
+* [GPT Watermark Remover](https://gptwatermarkremover.app/): Paste text from ChatGPT or any AI tool and it lists and removes hidden Unicode characters (zero-width spaces, narrow no-break spaces), showing where each one was. Free up to 3,000 characters, no sign-up.
 
 ## 📂 File Sharing
 
@@ -154,6 +155,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [This to that](http://thistothat.com/): Shows you what glue to use to stick anything to anything.
 * [WTF Should I make for dinner](http://www.whatthefuckshouldimakefordinner.com/): Tell the site what you have and see a list of possible recipes.
 * [Web Apps Directory](https://webapps.directory): Curated directory of web apps that run in the browser: design and dev tools, editors, converters and games. Free, no sign up.
+* [ChatExhibit](https://chatexhibit.app/): Turn a WhatsApp, iMessage or Telegram chat export into a numbered PDF with voice notes transcribed, handy when you need to show a conversation to a lawyer, landlord or HR. Free preview.
 
 ## 💰 Shopping and Deals
 
