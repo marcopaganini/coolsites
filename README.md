@@ -88,6 +88,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
   * [Pexels](https://www.pexels.com/)
   * [Pixabay](https://pixabay.com)
   * [Unsplash](https://unsplash.com/)
+* [LocalFileKit](https://www.getlocalfilekit.com/): Free image, PDF, audio and video tools (compress, resize, convert, merge, split, video to GIF) that run in your browser. Files stay on your device, nothing is uploaded, no sign-up.
 * [Online OCR](https://www.onlineocr.net/): Free online OCR service.
 * [Online PNG Tools](https://onlinepngtools.com/): Large number of tools to manipulate your PNGs online.
 * [Photopea](https://www.photopea.com/): Feature rich, free, online image editor (see also [Pixlr](https://pixlr.com/)).
