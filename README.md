@@ -67,11 +67,11 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 🎮 Games
 
+* [AI Overrun: Living City](https://ai-overrun-living-city.jk939393.chatgpt.site/?lite=1): Free 3D browser action sandbox with city exploration, vehicles and robot combat. Desktop keyboard and WebGL 2 recommended. Contains graphic fictional violence.
 * [CheapShark](https://www.cheapshark.com/): Compare the prices of many games across stores.
 * [My Abandonware](https://www.myabandonware.com/): Download abandonware games from 1978-2010.
 * [Oldgames Download](https://oldgamesdownload.com/): Archival website with a database of abandonware from the 70s to early 2000s, including Arcade, C64, DOS, PlayStation, Sega, Windows and more.
 * [Phoboslab Ztype](https://zty.pe): Fun spaceship typing game with awesome sound effects.
-* [Weaver Run](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive): Free 3D browser driving challenge. Take an eight-legged walker 60 metres through traffic and keep at least half its hull. No account or download. Keyboard recommended.
 
 ## ❤️  Health & Exercise
 
