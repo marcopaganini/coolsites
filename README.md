@@ -58,6 +58,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [DeepL](https://www.deepl.com/translator): Translate between many different languages.
 * [Etymonline](https://www.etymonline.com/): Find the origins of a word with this comprehensive and free English etymology dictionary.
 * [Reverse dictionary](https://www.onelook.com/reverse-dictionary.shtml): Enter a word, phrase, description, or pattern to find related words.
+* [Text Tool Shed Sentence Counter](https://texttoolshed.com/sentence-counter/): Count sentences and find long sentences in a draft.
 
 ## 📂 File Sharing
 
