@@ -97,6 +97,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [tldraw.com](https://www.tldraw.com/): A simple, no frills vector based online sketching page.
 * [tinyPNG](https://tinypng.com): Smart WebP, PNG, and JPEG compression.
 * [Vintage Photo Prompt](https://vintagephotoprompt.com/): Free, no-signup gallery of 1980s-style AI photo prompts.  Copy one into ChatGPT or Gemini to turn a photo into a retro yearbook, prom or mall portrait.
+* [Wrapped Me](https://wrappedme.com/): Make a year-in-review card from a short ChatGPT recap or your own highlights, then download it as a square, story, or landscape PNG. Free, with no signup or chat archive upload.
 
 ## 🌐 Internet Life
 
