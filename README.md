@@ -161,6 +161,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 * [CamelCamelCamel](https://camecamelcamel.com): See Amazon price history and set email alerts for any product.
 * [Pika Pika deals](https://pikapikadeals.com): Discover deals across Amazon, Target, and Bestbuy.
+* [RestockCheck](https://restockcheck.com/): Real-time Apple Store pickup stock checker for iPhone models with 5-second polling across retail locations. Free to browse live inventory without sign-in; includes one free stock alert (freemium for additional alerts).
 * [ReviewMeta](https://reviewmeta.com/): Review Amazon reviews and provide an adjusted rating.
 * [car-part.com](https://www.car-part.com/): Locate the nearest recycler that has specific parts for your car.
 
