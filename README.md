@@ -67,6 +67,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 🎮 Games
 
+* [Batter Hurry!](https://webgamesdaily.com/batter-hurry): Answer five daily trivia questions before your pancakes burn. Free to play in an English-language browser quiz, with no sign-up.
 * [CheapShark](https://www.cheapshark.com/): Compare the prices of many games across stores.
 * [My Abandonware](https://www.myabandonware.com/): Download abandonware games from 1978-2010.
 * [Oldgames Download](https://oldgamesdownload.com/): Archival website with a database of abandonware from the 70s to early 2000s, including Arcade, C64, DOS, PlayStation, Sega, Windows and more.
