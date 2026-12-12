@@ -90,6 +90,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
   * [Pexels](https://www.pexels.com/)
   * [Pixabay](https://pixabay.com)
   * [Unsplash](https://unsplash.com/)
+* [FujinAI Image Compressor](https://www.fujindeai.com/tools/compress-image): Compress JPG, PNG and WebP in the browser with adjustable quality and maximum width. Free, with no signup or file upload for compression.
 * [LocalFileKit](https://www.getlocalfilekit.com/): Free image, PDF, audio and video tools (compress, resize, convert, merge, split, video to GIF) that run in your browser. Files stay on your device, nothing is uploaded, no sign-up.
 * [Online OCR](https://www.onlineocr.net/): Free online OCR service.
 * [Online PNG Tools](https://onlinepngtools.com/): Large number of tools to manipulate your PNGs online.
