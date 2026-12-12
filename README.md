@@ -33,6 +33,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 📘 Books & Reference
 
+* [AI API Gateway Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings): Compare third-party LLM API gateway rates for input and output tokens, with model-check and cache information. Free to read; no signup.
 * [ManualsLib](https://manualslib.com): View online manuals for many different products.
 * [Name Awesome](https://nameawesome.com): Explore U.S. baby name popularity from 1880 to 2025, with name meanings, origins, and a state-by-state name map.
 * [Petrucci Music Library](https://imslp.org/wiki/Main_Page): Giant collection of public domain music scores.
