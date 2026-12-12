@@ -137,6 +137,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 🔧 Life hacks & Generally useful sites
 
+* [Aethel](https://aethel.pro/practice): Free interview practice for developers and other roles: pick a role and level, answer, and get an instant check on each answer that quotes your own words. No account needed. Paid plans are only for hiring teams.
 * [Countdown to Holidays](https://countdowntoholidays.com): Live countdowns to every major U.S. holiday, a list of all eleven federal holidays with observed dates, and a days until calculator for any date. Free, no sign up.
 * [CountMetrik Tap Counter](https://countmetrik.com/tap-counter): Free browser-based tap counter for repeated manual counting, with undo, targets, local saving, fullscreen and no signup.
 * [Eon Tools](https://eontools.com/): Thousands of tools that run instantly in your browser. No sign ups, no waiting, no unnecessary friction.
