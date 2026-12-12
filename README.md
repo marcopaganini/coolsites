@@ -6,6 +6,8 @@ find them again).
 
 ## Please read this before submitting something
 
+👉👉🏻👉🏿 **IMPORTANT**: If you submit a PR, **please consider starring this repository**. I receive an immense amount of PR requests, but few stars. More stars mean more visibility to this repo and to your link.
+
 There's no hard criteria for inclusion, but keep a few basics in mind:
 
 ✔️  The site should be generally useful and/or cool.</br>
@@ -69,6 +71,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [My Abandonware](https://www.myabandonware.com/): Download abandonware games from 1978-2010.
 * [Oldgames Download](https://oldgamesdownload.com/): Archival website with a database of abandonware from the 70s to early 2000s, including Arcade, C64, DOS, PlayStation, Sega, Windows and more.
 * [Phoboslab Ztype](https://zty.pe): Fun spaceship typing game with awesome sound effects.
+* [Solitaire for Seniors](https://solitaireforseniors.com): Free Klondike solitaire and mahjong with large cards and tiles, tap to move, unlimited free Undo and Hint, and no timer. Made for older players. No sign up, no download.
 
 ## ❤️  Health & Exercise
 
@@ -82,13 +85,16 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [BigJPG](https://bigjpg.com/): Use AI to increase the size of your images.
 * [CleanPNG](https://www.cleanpng.com/): Clean and free PNG images, with transparent backgrounds, ready to use.
 * [Excalidraw](https://excalidraw.com/): A free, open-source virtual whiteboard for creating hand-drawn-style diagrams and sketches.
+* [Free Passport Photo Maker](https://free-passport-photo-maker.web-free.site/): Make passport and ID photos in the browser with official sizes (35×45 mm, US 2×2 in), white background and printable sheets. Free, no sign-up, no watermark, photos stay on your device.
 * Free stock photos, images & videos:
   * [Pexels](https://www.pexels.com/)
   * [Pixabay](https://pixabay.com)
   * [Unsplash](https://unsplash.com/)
 * [FujinAI Image Compressor](https://www.fujindeai.com/tools/compress-image): Compress JPG, PNG and WebP in the browser with adjustable quality and maximum width. Free, with no signup or file upload for compression.
+* [LocalFileKit](https://www.getlocalfilekit.com/): Free image, PDF, audio and video tools (compress, resize, convert, merge, split, video to GIF) that run in your browser. Files stay on your device, nothing is uploaded, no sign-up.
 * [Online OCR](https://www.onlineocr.net/): Free online OCR service.
 * [Online PNG Tools](https://onlinepngtools.com/): Large number of tools to manipulate your PNGs online.
+* [Photo Tool Shed](https://phototoolshed.com/): Resize and compress photo batches, convert HEIC and WebP, and crop images using free browser tools that work without a login.
 * [Photopea](https://www.photopea.com/): Feature rich, free, online image editor (see also [Pixlr](https://pixlr.com/)).
 * [Pic2Vector](https://pic2vector.com/): Convert PNG, JPG and WebP images to SVG in the browser; free, no signup, images are not uploaded.
 * [remove.bg](https://www.remove.bg/): Uses AI to remove the background of pictures. Does an incredible job, but the free version is limited to low resolution images.
@@ -119,29 +125,35 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## 🕶 Just cool and fun
 
 * [Animated Knots](https://www.animatedknots.com): Learn how to tie different knots with clear 3D animations.
+* [Futureme](https://www.futureme.org/): Write a letter to the future. Allows you to send your future self an email. Remember what you were thinking a number of years ago and see how your life has been going.
+* [I Am Bored](https://iambored.site/): An interactive web platform designed to help users break out of boredom by teleporting them to a random, curated website.
 * [IQMAXXING](https://iqmaxxing.org/): Free brain training in the browser with no account: dual and quad n-back, memory span, reaction time and Stroop, with your runs charted over time.
 * [Omnichord Online](https://www.omnichordonline.com): It is an online simulator for the classic instrument **Omnichord OM-27**. You can play it anytime for free in your PC or mobile browser, enjoying its authentic sound and the joy of creation.
 * [PickerSpin](https://pickerspin.co/): Free spin-the-wheel random picker with no signup or ads — also does dice rolls, a 90-ball bingo caller, and team generation. Every draw is provably fair via the browser's Web Crypto API, with a public page to verify it.
 * [ReactionMetric](https://reactionmetric.com/): Free browser reaction-time benchmark with repeatable five-trial tests and clear result statistics.
+* [Small San Francisco](https://smallsf.com): An animated visualization of San Francisco with live data from ships, airplanes, Waymo cars, etc...
+* [Sound Buttons](https://soundbuttons.cc/): 150,000+ instant sound buttons — meme, game, movie and effect sounds play with one click, no signup. Download MP3s and build your own soundboards.
 * [Text Smileys Generator](https://lenny-face-generator.textsmilies.com/): Generate "Lenny Faces" for any situation. :)
+* [This person does not exist](https://thispersondoesnotexist.com/): AI generated faces of non-existent people. A new and unique face on every page refresh.
 * [Where is this?](https://www.where-is-this.com/): Send a picture and have the location it was taken identified.
 * [WowColoring](https://wowcoloring.com/): Free printable coloring pages for kids and adults. 2,000+ PDF sheets across 50+ themes like animals, mandalas, and holidays, no sign-up needed.
 * [You're getting old!](https://you.regettingold.com): Report full of interesting stuff based on your birthdate.
-* [futureme](https://www.futureme.org/): Write a letter to the future. Allows you to send your future self an email. Remember what you were thinking a number of years ago and see how your life has been going.
-* [iambored.site](https://iambored.site/): An interactive web platform designed to help users break out of boredom by teleporting them to a random, curated website.
-* [thispersondoesnotexist.com](https://thispersondoesnotexist.com/): AI generated faces of non-existent people. A new and unique face on every page refresh.
 
 ## 🔧 Life hacks & Generally useful sites
 
+* [Countdown to Holidays](https://countdowntoholidays.com): Live countdowns to every major U.S. holiday, a list of all eleven federal holidays with observed dates, and a days until calculator for any date. Free, no sign up.
 * [CountMetrik Tap Counter](https://countmetrik.com/tap-counter): Free browser-based tap counter for repeated manual counting, with undo, targets, local saving, fullscreen and no signup.
+* [Device Tool Shed](https://devicetoolshed.com/) - Check everyday devices such as a webcam, microphone, display, keyboard, or controller directly in a browser.
 * [Eon Tools](https://eontools.com/): Thousands of tools that run instantly in your browser. No sign ups, no waiting, no unnecessary friction.
 * [EveryApp](https://everyapp.pro): 300+ tools, apps and games in the browser: PDF and image tools, calculators, habit and expense trackers, flashcards, Sudoku, chess and more. Most are free; an optional paid Pro plan unlocks the rest and bigger files.
 * [Excalidraw](https://excalidraw.com/): A free, open-source virtual whiteboard for creating hand-drawn-style diagrams and sketches.
 * [Get Human](https://gethuman.com/): Shortcuts to get a human on the phone faster when calling customer service numbers.
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/): Paste a YouTube link and read the video's transcript instead of watching it. A few free transcripts a day, no sign-up needed.
+* [Hourly Time Card](https://hourlytimecard.com/): Free weekly time card calculator. Type clock-in and clock-out times, take off lunch breaks and get total hours, overtime and pay, then save a PDF or CSV. No sign-up; saved weeks stay in your browser.
 * [Just the Recipe](https://www.justtherecipe.com/): Get just the ingredients and instructions for any recipe. No life story, no pop-ups, no email lists.
 * [Knexio](https://knexio.xyz): Free online tools & calculators — AI tools, business calculators, games, formatters, and guides.
 * [Lemon Law Finder](https://lemonlawfinder.com/): Free check of whether your car counts as a lemon under your US state's lemon law, with plain-English guides to every state's law. No sign-up.
+* [PdfWord](https://pdfwordtools.pages.dev): 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 * [PWA Directory](https://pwa.directory): Directory of installable Progressive Web Apps, showing offline support and install details for each. Free, no sign up.
 * [Post-Retirement FIRE calculator](https://engaging-data.com/will-money-last-retire-early/): Will your money survive early retirement?
 * [Secret Santa Generator](https://secretsantagenerator.xyz/): Free Secret Santa draw for 3 to 200 people, with exclusions (so couples don't draw each other) and a budget. Everyone gets a private link, or you print slips. No sign-up, no emails.
