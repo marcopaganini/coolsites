@@ -147,6 +147,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Eon Tools](https://eontools.com/): Thousands of tools that run instantly in your browser. No sign ups, no waiting, no unnecessary friction.
 * [EveryApp](https://everyapp.pro): 300+ tools, apps and games in the browser: PDF and image tools, calculators, habit and expense trackers, flashcards, Sudoku, chess and more. Most are free; an optional paid Pro plan unlocks the rest and bigger files.
 * [Excalidraw](https://excalidraw.com/): A free, open-source virtual whiteboard for creating hand-drawn-style diagrams and sketches.
+*[File For Freelance](https://freedl.pages.dev/): Free downloads of freeware, source code, design elements and templates; most items free, a few premium, no sign-up to browse.
 * [Get Human](https://gethuman.com/): Shortcuts to get a human on the phone faster when calling customer service numbers.
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/): Paste a YouTube link and read the video's transcript instead of watching it. A few free transcripts a day, no sign-up needed.
 * [Hourly Time Card](https://hourlytimecard.com/): Free weekly time card calculator. Type clock-in and clock-out times, take off lunch breaks and get total hours, overtime and pay, then save a PDF or CSV. No sign-up; saved weeks stay in your browser.
