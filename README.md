@@ -61,6 +61,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 📂 File Sharing
 
+* [FileToLink](https://filetolink.app/): Turn any file into a link; recipients need no account. Freemium: files up to 10 MB free (without signing in, links last 24 hours), paid plans from $3/month.
 * [Just Beam It](https://justbeamit.com/): Transfer a file directly from your browser to another.
 * [We Transfer](https://wetransfer.com/): Transfer files of up to 2GB online for free.
 * [Wormhole.app](https://wormhole.app/): Encrypted, peer-to-peer file transfer.
