@@ -159,6 +159,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Secret Santa Generator](https://secretsantagenerator.xyz/): Free Secret Santa draw for 3 to 200 people, with exclusions (so couples don't draw each other) and a budget. Everyone gets a private link, or you print slips. No sign-up, no emails.
 * [Still Tasty](https://stilltasty.com/): How long will your favorite food or beverage stay safe and tasty?
 * [Supercook](https://www.supercook.com): Helps you figure out dinner based on what you already have in the house.
+  *[The PayDates](https://thepaydates.com): Independent, non-government directory of US SNAP and federal benefit payment dates by state and program, with sources and official-resource links.
 * [This to that](http://thistothat.com/): Shows you what glue to use to stick anything to anything.
 * [WTF Should I make for dinner](http://www.whatthefuckshouldimakefordinner.com/): Tell the site what you have and see a list of possible recipes.
 * [Web Apps Directory](https://webapps.directory): Curated directory of web apps that run in the browser: design and dev tools, editors, converters and games. Free, no sign up.
