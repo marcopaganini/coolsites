@@ -82,24 +82,24 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 📷 Images
 
-* [BigJPG](https://bigjpg.com/): Use AI to increase the size of your images.
-* [CleanPNG](https://www.cleanpng.com/): Clean and free PNG images, with transparent backgrounds, ready to use.
 * [Excalidraw](https://excalidraw.com/): A free, open-source virtual whiteboard for creating hand-drawn-style diagrams and sketches.
 * [Free Passport Photo Maker](https://free-passport-photo-maker.web-free.site/): Make passport and ID photos in the browser with official sizes (35×45 mm, US 2×2 in), white background and printable sheets. Free, no sign-up, no watermark, photos stay on your device.
 * Free stock photos, images & videos:
+  * [CleanPNG](https://www.cleanpng.com/): Clean and free PNG images, with transparent backgrounds, ready to use.
   * [Pexels](https://www.pexels.com/)
   * [Pixabay](https://pixabay.com)
   * [Unsplash](https://unsplash.com/)
-* [FujinAI Image Compressor](https://www.fujindeai.com/tools/compress-image): Compress JPG, PNG and WebP in the browser with adjustable quality and maximum width. Free, with no signup or file upload for compression.
-* [LocalFileKit](https://www.getlocalfilekit.com/): Free image, PDF, audio and video tools (compress, resize, convert, merge, split, video to GIF) that run in your browser. Files stay on your device, nothing is uploaded, no sign-up.
+* Image converters and utilities
+  * [BigJPG](https://bigjpg.com/): Use AI to increase the size of your images.
+  * [FujinAI Image Compressor](https://www.fujindeai.com/tools/compress-image): Compress JPG, PNG and WebP in the browser with adjustable quality and maximum width. Free, with no signup or file upload for compression.
+  * [LocalFileKit](https://www.getlocalfilekit.com/): Free image, PDF, audio and video tools (compress, resize, convert, merge, split, video to GIF) that run in your browser. Files stay on your device, nothing is uploaded, no sign-up.
+  * [Online PNG Tools](https://onlinepngtools.com/): Large number of tools to manipulate your PNGs online.
+  * [Photo Tool Shed](https://phototoolshed.com/): Resize and compress photo batches, convert HEIC and WebP, and crop images using free browser tools that work without a login.
+  * [Pic2Vector](https://pic2vector.com/): Convert PNG, JPG and WebP images to SVG in the browser; free, no signup, images are not uploaded.
+  * [tinyPNG](https://tinypng.com): Smart WebP, PNG, and JPEG compression.
 * [Online OCR](https://www.onlineocr.net/): Free online OCR service.
-* [Online PNG Tools](https://onlinepngtools.com/): Large number of tools to manipulate your PNGs online.
-* [Photo Tool Shed](https://phototoolshed.com/): Resize and compress photo batches, convert HEIC and WebP, and crop images using free browser tools that work without a login.
 * [Photopea](https://www.photopea.com/): Feature rich, free, online image editor (see also [Pixlr](https://pixlr.com/)).
-* [Pic2Vector](https://pic2vector.com/): Convert PNG, JPG and WebP images to SVG in the browser; free, no signup, images are not uploaded.
-* [remove.bg](https://www.remove.bg/): Uses AI to remove the background of pictures. Does an incredible job, but the free version is limited to low resolution images.
 * [tldraw.com](https://www.tldraw.com/): A simple, no frills vector based online sketching page.
-* [tinyPNG](https://tinypng.com): Smart WebP, PNG, and JPEG compression.
 * [Vintage Photo Prompt](https://vintagephotoprompt.com/): Free, no-signup gallery of 1980s-style AI photo prompts.  Copy one into ChatGPT or Gemini to turn a photo into a retro yearbook, prom or mall portrait.
 
 ## 🌐 Internet Life
