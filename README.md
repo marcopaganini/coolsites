@@ -105,6 +105,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## 🌐 Internet Life
 
 * [12ft](https://12ft.io): Bypass paywalls and removes ads from webpages.  Nothing to install, just copy and paste the link.
+* [12happy Down Checker](https://www.12hpy.com/tools/website-down-checker): Check whether a website is down for everyone or just you, from three locations (New York, Amsterdam and Tel Aviv) at once, with the status code and response time for each. Completely free, no registration.
 * [Console Living Room](https://archive.org/details/consolelivingroom): Play many classic arcade games directly from your web browser.
 * [Down Detector](https://downdetector.com): Is a website/service down for everybody or just for you?
 * [Down for everyone or just me?](https://downforeveryoneorjustme.com/): Another site to check the status of popular internet websites.
