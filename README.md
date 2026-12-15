@@ -67,6 +67,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 🎮 Games
 
+* [Catplay](https://catplay.games/#your-cat): Pet a photo of your own cat with a mouse or finger. Mark a favorite spot and scratch it to see hearts. Free, no account required, and the photo stays in your browser.
 * [CheapShark](https://www.cheapshark.com/): Compare the prices of many games across stores.
 * [My Abandonware](https://www.myabandonware.com/): Download abandonware games from 1978-2010.
 * [Oldgames Download](https://oldgamesdownload.com/): Archival website with a database of abandonware from the 70s to early 2000s, including Arcade, C64, DOS, PlayStation, Sega, Windows and more.
