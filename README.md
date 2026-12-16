@@ -97,6 +97,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Photo Tool Shed](https://phototoolshed.com/): Resize and compress photo batches, convert HEIC and WebP, and crop images using free browser tools that work without a login.
 * [Photopea](https://www.photopea.com/): Feature rich, free, online image editor (see also [Pixlr](https://pixlr.com/)).
 * [Pic2Vector](https://pic2vector.com/): Convert PNG, JPG and WebP images to SVG in the browser; free, no signup, images are not uploaded.
+- [PixTools](https://pixtools.store/): 89 free image tools that run in your browser — compress to an exact KB size (20/50/100/200KB), resize and convert with no uploads, no sign-up and no watermark.  
 * [remove.bg](https://www.remove.bg/): Uses AI to remove the background of pictures. Does an incredible job, but the free version is limited to low resolution images.
 * [tldraw.com](https://www.tldraw.com/): A simple, no frills vector based online sketching page.
 * [tinyPNG](https://tinypng.com): Smart WebP, PNG, and JPEG compression.
