@@ -157,6 +157,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [PWA Directory](https://pwa.directory): Directory of installable Progressive Web Apps, showing offline support and install details for each. Free, no sign up.
 * [Post-Retirement FIRE calculator](https://engaging-data.com/will-money-last-retire-early/): Will your money survive early retirement?
 * [Secret Santa Generator](https://secretsantagenerator.xyz/): Free Secret Santa draw for 3 to 200 people, with exclusions (so couples don't draw each other) and a budget. Everyone gets a private link, or you print slips. No sign-up, no emails.
+* [SpokesX Free Video Tools](https://www.spokesx.com/tools): Eight free browser-based video utilities — speaking-time script calculator, 9:16 TikTok/Reels/Shorts caption safe-zone checker, storyboard shot planner, hook A/B test matrix and publishing cadence planner. All 8 tools run in the browser for free with no sign-up or upload required (optional paid AI video studio is separate).
 * [Still Tasty](https://stilltasty.com/): How long will your favorite food or beverage stay safe and tasty?
 * [Supercook](https://www.supercook.com): Helps you figure out dinner based on what you already have in the house.
 * [This to that](http://thistothat.com/): Shows you what glue to use to stick anything to anything.
