@@ -115,6 +115,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Namechk](https://namechk.com): For a given name, check multiple domains and social media username presence. Useful when choosing site and product names.
 * [PDF Escape](https://www.pdfescape.com): Free PDF editor and form filler. No need to print and fill PDFs by hand.
 * [Privnote](https://privnote.com/): Send notes that will self-destruct after being read.
+* [ScrapingRabbit Free Tools](https://scrapingrabbit.com/free-tools): About 100 free web tools that need no sign-up: read YouTube comments, look up public Instagram, TikTok, Bluesky and Telegram profiles, check a domain's age, see Google autocomplete ideas, and convert JSON, CSV and YAML.
 * [Terms of Service, Didn't Read](https://tosdr.org/): Provides a human readable summary of various terms of service and ranks them for privacy.
 * [Virus Total](https://www.virustotal.com): Check a website (links) or a file for virus and malware.
 * [Zero Dollar Domains](https://arynjennen1989-stack.github.io/): Live RDAP Hunter for unused cheap TLD names plus a catalog of still-free domain programs (eu.org, is-a.dev). Not an expired-.com dump.
