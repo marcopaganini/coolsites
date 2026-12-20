@@ -68,6 +68,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## 🎮 Games
 
 * [CheapShark](https://www.cheapshark.com/): Compare the prices of many games across stores.
+* [Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play): Escape a haunted hallway three times as the gaps move and a ghost repeats your last run. Play free with touch or a keyboard, solo or by passing one device around. No sign-up or download.
 * [My Abandonware](https://www.myabandonware.com/): Download abandonware games from 1978-2010.
 * [Oldgames Download](https://oldgamesdownload.com/): Archival website with a database of abandonware from the 70s to early 2000s, including Arcade, C64, DOS, PlayStation, Sega, Windows and more.
 * [Phoboslab Ztype](https://zty.pe): Fun spaceship typing game with awesome sound effects.
