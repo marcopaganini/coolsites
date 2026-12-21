@@ -33,6 +33,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 📘 Books & Reference
 
+* [Carbon Survival Guide](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en): Look up 320 everyday questions in English and Chinese. Print a pocket route card, calculate a food cart’s break-even point, or compose four bars on five keys. Free, no account needed.
 * [ManualsLib](https://manualslib.com): View online manuals for many different products.
 * [Name Awesome](https://nameawesome.com): Explore U.S. baby name popularity from 1880 to 2025, with name meanings, origins, and a state-by-state name map.
 * [Petrucci Music Library](https://imslp.org/wiki/Main_Page): Giant collection of public domain music scores.
