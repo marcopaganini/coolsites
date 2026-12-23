@@ -129,6 +129,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [I Am Bored](https://iambored.site/): An interactive web platform designed to help users break out of boredom by teleporting them to a random, curated website.
 * [IQMAXXING](https://iqmaxxing.org/): Free brain training in the browser with no account: dual and quad n-back, memory span, reaction time and Stroop, with your runs charted over time.
 * [Omnichord Online](https://www.omnichordonline.com): It is an online simulator for the classic instrument **Omnichord OM-27**. You can play it anytime for free in your PC or mobile browser, enjoying its authentic sound and the joy of creation.
+* [OpenMeWhen](https://openmewhen.app/): Write letters for someone to open at different moments and share them in one link. Freemium: up to six letters are free, and neither person needs an account.
 * [PickerSpin](https://pickerspin.co/): Free spin-the-wheel random picker with no signup or ads — also does dice rolls, a 90-ball bingo caller, and team generation. Every draw is provably fair via the browser's Web Crypto API, with a public page to verify it.
 * [ReactionMetric](https://reactionmetric.com/): Free browser reaction-time benchmark with repeatable five-trial tests and clear result statistics.
 * [Small San Francisco](https://smallsf.com): An animated visualization of San Francisco with live data from ships, airplanes, Waymo cars, etc...
