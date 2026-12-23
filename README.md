@@ -141,6 +141,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 🔧 Life hacks & Generally useful sites
 
+* [Bracketmade](https://bracketmade.com/): Tournament bracket maker for game nights and office pools: single or double elimination, round robin and Swiss, with a shareable link and printing. Freemium: free with no sign-up up to 16 teams; bigger brackets are paid.
 * [Countdown to Holidays](https://countdowntoholidays.com): Live countdowns to every major U.S. holiday, a list of all eleven federal holidays with observed dates, and a days until calculator for any date. Free, no sign up.
 * [CountMetrik Tap Counter](https://countmetrik.com/tap-counter): Free browser-based tap counter for repeated manual counting, with undo, targets, local saving, fullscreen and no signup.
 * [Device Tool Shed](https://devicetoolshed.com/) - Check everyday devices such as a webcam, microphone, display, keyboard, or controller directly in a browser.
