@@ -68,7 +68,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## 🎮 Games
 
 * [CheapShark](https://www.cheapshark.com/): Compare the prices of many games across stores.
-* [Lamp Town](https://lumi.realgroup.app): Block puzzle where the dark marks the cell it will take next, and every new stage you win brings light home to build your own village. No sign up, no download, no timer.
+* [Lamp Town](https://lamptown.app): Block puzzle where the dark marks the cell it will take next, and every new stage you win brings light home to build your own village. No sign up, no download, no timer.
 * [My Abandonware](https://www.myabandonware.com/): Download abandonware games from 1978-2010.
 * [Oldgames Download](https://oldgamesdownload.com/): Archival website with a database of abandonware from the 70s to early 2000s, including Arcade, C64, DOS, PlayStation, Sega, Windows and more.
 * [Phoboslab Ztype](https://zty.pe): Fun spaceship typing game with awesome sound effects.
