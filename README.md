@@ -112,6 +112,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Fast](https://fast.com/): Simple site to check your network connection speed.
 * [Have I been Pwned](https://haveibeenpwned.com/): Check if your passwords and other data leaked in any data breach.
 * [I Love PDF](https://ilovepdf.com): Many tools to manipulate PDF files (merge, split, convert, organize, add watermark, etc...)
+* [Is my site down?](https://bizgoat.io/tools/is-my-site-down): Checks a website from an outside server right now and shows whether it's up, how long it took to answer and the error if it isn't. Free, no sign-up.
 * [Namechk](https://namechk.com): For a given name, check multiple domains and social media username presence. Useful when choosing site and product names.
 * [PDF Escape](https://www.pdfescape.com): Free PDF editor and form filler. No need to print and fill PDFs by hand.
 * [Privnote](https://privnote.com/): Send notes that will self-destruct after being read.
