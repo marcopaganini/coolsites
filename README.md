@@ -183,6 +183,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [ADS-B Exchange](https://globe.adsbexchange.com/): Flight tracker and mapper, using crowdsourced data.
 * [Flight Radar 24](https://www.flightradar24.com/): See a map of aircraft flying around any location, including aircraft type, airspeed, altitude, and flight plan. Also provides details on specific flights (Note: they deprecated their paid app a while ago and moved to a subscription model, rendering paid apps useless and upsetting a _lot_ of people a few years ago. Tread carefully if you plan to purchase anything from them.)
 * [FlightAware](https://flightaware.com/): Another real-time flight tracker.
+* [Trip Globe](https://esim.feivora.com/en/globe/?ref=coolsites): Turn travel photos, boarding passes or a typed route into a 3D globe where the cities you visited light up, then save it as a video. Free, no sign-up, and photos stay on your device.
 
 ## ☀️  Weather
 
