@@ -105,6 +105,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## 🌐 Internet Life
 
 * [12ft](https://12ft.io): Bypass paywalls and removes ads from webpages.  Nothing to install, just copy and paste the link.
+* [CECO PDF](https://cecopdf.com/): Fix a wrong word in a PDF or a scan in the document's own font; every page is compared afterwards so nothing else changes. Also merges, splits, compresses and converts. Every tool is free for now; downloading asks for a confirmed email address (paid plans exist but are paused).
 * [Console Living Room](https://archive.org/details/consolelivingroom): Play many classic arcade games directly from your web browser.
 * [Down Detector](https://downdetector.com): Is a website/service down for everybody or just for you?
 * [Down for everyone or just me?](https://downforeveryoneorjustme.com/): Another site to check the status of popular internet websites.
