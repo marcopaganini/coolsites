@@ -190,4 +190,3 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## ☀️  Weather
 
 * [National Weather Service](https://weather.gov): The venerable weather.gov website. No ads, registration or frills. Just precise weather information when you need it.
-* [SleepCalcPro](https://sleepcalcpro.com): Free, no-signup sleep calculator for bedtime and wake-up times based on 90-minute sleep cycles, naps, 
