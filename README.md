@@ -105,6 +105,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## 🌐 Internet Life
 
 * [12ft](https://12ft.io): Bypass paywalls and removes ads from webpages.  Nothing to install, just copy and paste the link.
+* [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker): Type a web page address and get a score out of 100, with plain-English fixes for how it shows up in Google, on phones and when shared. Free, no registration.
 * [Console Living Room](https://archive.org/details/consolelivingroom): Play many classic arcade games directly from your web browser.
 * [Down Detector](https://downdetector.com): Is a website/service down for everybody or just for you?
 * [Down for everyone or just me?](https://downforeveryoneorjustme.com/): Another site to check the status of popular internet websites.
