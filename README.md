@@ -78,6 +78,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Eat this Much](https://www.eatthismuch.com/): Create a personalized meal plan based on your food preferences, budget, and schedule.
 * [Muscle Wiki](https://musclewiki.com): Choose muscles on a body diagram and see videos on how to exercise them.
 * [Noises Online](http://noises.online): Decompress from your day with relaxing sounds.
+* [SleepCalcPro](https://sleepcalcpro.com): Free, no-signup sleep calculator for bedtime and wake-up times based on 90-minute sleep cycles, naps, sleep debt and sleep by age.
 * [Subskills](https://subskills.xyz): Free sports technique videos from YouTube, TikTok and Instagram, sorted by sport, sub-skill and level.
 
 ## 📷 Images
@@ -189,3 +190,4 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## ☀️  Weather
 
 * [National Weather Service](https://weather.gov): The venerable weather.gov website. No ads, registration or frills. Just precise weather information when you need it.
+* [SleepCalcPro](https://sleepcalcpro.com): Free, no-signup sleep calculator for bedtime and wake-up times based on 90-minute sleep cycles, naps, 
