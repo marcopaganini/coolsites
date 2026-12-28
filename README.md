@@ -141,6 +141,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 🔧 Life hacks & Generally useful sites
 
+* [Billsmith](https://billsmith.app): Make an invoice, estimate or receipt in your browser and download it as a PDF or Word file, plus 130+ calculators for building trades (concrete, roofing, electrical, HVAC, unit conversions). Free, no sign-up, no watermark.
 * [Countdown to Holidays](https://countdowntoholidays.com): Live countdowns to every major U.S. holiday, a list of all eleven federal holidays with observed dates, and a days until calculator for any date. Free, no sign up.
 * [CountMetrik Tap Counter](https://countmetrik.com/tap-counter): Free browser-based tap counter for repeated manual counting, with undo, targets, local saving, fullscreen and no signup.
 * [Device Tool Shed](https://devicetoolshed.com/) - Check everyday devices such as a webcam, microphone, display, keyboard, or controller directly in a browser.
@@ -158,6 +159,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Post-Retirement FIRE calculator](https://engaging-data.com/will-money-last-retire-early/): Will your money survive early retirement?
 * [Secret Santa Generator](https://secretsantagenerator.xyz/): Free Secret Santa draw for 3 to 200 people, with exclusions (so couples don't draw each other) and a budget. Everyone gets a private link, or you print slips. No sign-up, no emails.
 * [SelfMosaic](https://selfmosaic.app/): Plan your day around fixed times. Freemium. Planning is free without an account.
+* [SpeakerEject Surround Sound Test](https://speakereject.com/surround-sound-test/): Free 5.1 and 7.1 speaker channel test files with spoken labels and reference tones. No sign-up.
 * [Still Tasty](https://stilltasty.com/): How long will your favorite food or beverage stay safe and tasty?
 * [Supercook](https://www.supercook.com): Helps you figure out dinner based on what you already have in the house.
 * [This to that](http://thistothat.com/): Shows you what glue to use to stick anything to anything.
