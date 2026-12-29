@@ -42,6 +42,8 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 📧 Email
 
+* [Free Custom Domain Email](https://freecustomdomain.email/): Free public beta for hosting up to ten separate mailboxes on one domain you own, with 500 MB of shared storage, webmail, IMAP and SMTP. An account and DNS access are required, and signup is subject to beta capacity.
+
 * These sites allow you to generate disposable and temporary email addresses:
   * [10 Minute Mail](https://10minutemail.com/)
   * [Guerrila Mail](https://www.guerrillamail.com/inbox)
