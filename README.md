@@ -155,6 +155,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Just the Recipe](https://www.justtherecipe.com/): Get just the ingredients and instructions for any recipe. No life story, no pop-ups, no email lists.
 * [Knexio](https://knexio.xyz): Free online tools & calculators — AI tools, business calculators, games, formatters, and guides.
 * [Lemon Law Finder](https://lemonlawfinder.com/): Free check of whether your car counts as a lemon under your US state's lemon law, with plain-English guides to every state's law. No sign-up.
+* [Measure Buy Build](https://measurebuybuild.pages.dev/): 19 free DIY calculators for paint, flooring, tile, drywall, roofing and more, each with package sizes, waste, estimated cost, tutorial and printable shopping list. No sign up. Estimates only.
 * [PdfWord](https://pdfwordtools.pages.dev): 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 * [PWA Directory](https://pwa.directory): Directory of installable Progressive Web Apps, showing offline support and install details for each. Free, no sign up.
 * [Post-Retirement FIRE calculator](https://engaging-data.com/will-money-last-retire-early/): Will your money survive early retirement?
@@ -176,6 +177,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [car-part.com](https://www.car-part.com/): Locate the nearest recycler that has specific parts for your car.
 
 ## 📀 Streaming audio & video (TV, shows, etc)
+
 
 * [I have no TV](https://ihavenotv.com): Access to a large curated list of documentaries that you can watch online for free.
 * [Roam Radio](https://roamradios.com): Free directory of live radio stations from around the world, browsable by country, genre and language.
