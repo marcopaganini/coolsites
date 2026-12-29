@@ -76,6 +76,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## ❤️  Health & Exercise
 
 * [Eat this Much](https://www.eatthismuch.com/): Create a personalized meal plan based on your food preferences, budget, and schedule.
+* [Health Vietnam](https://healthvietnam.com/en/tools): Free, no-signup browser-private clinical and nutrition calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, blood pressure, due date, child growth) plus an 8-language evidence-based health reference library, 5 open `SKILL.md` agent skills, and a zero-auth Remote MCP server (informational, non-diagnostic).
 * [Muscle Wiki](https://musclewiki.com): Choose muscles on a body diagram and see videos on how to exercise them.
 * [Noises Online](http://noises.online): Decompress from your day with relaxing sounds.
 * [Subskills](https://subskills.xyz): Free sports technique videos from YouTube, TikTok and Instagram, sorted by sport, sub-skill and level.
