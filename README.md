@@ -72,6 +72,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Oldgames Download](https://oldgamesdownload.com/): Archival website with a database of abandonware from the 70s to early 2000s, including Arcade, C64, DOS, PlayStation, Sega, Windows and more.
 * [Phoboslab Ztype](https://zty.pe): Fun spaceship typing game with awesome sound effects.
 * [Solitaire for Seniors](https://solitaireforseniors.com): Free Klondike solitaire and mahjong with large cards and tiles, tap to move, unlimited free Undo and Hint, and no timer. Made for older players. No sign up, no download.
+* [Walk and Guess](https://walkandguess.com/): Free, zero-login 3D street-walking geography game across hundreds of historic world cities in 180+ countries (with new ones added regularly), featuring live local weather, collectible culture cards, and celebratory city-themed 3D outfits.
 
 ## ❤️  Health & Exercise
 
