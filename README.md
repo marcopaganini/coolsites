@@ -61,6 +61,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 📂 File Sharing
 
+* [file.tc](https://www.file.tc/): Send files, text and links between a phone and any browser by scanning a QR code, encrypted and peer-to-peer. Freemium: receiving, texts, links and small files work without an account, bigger files need a free one.
 * [Just Beam It](https://justbeamit.com/): Transfer a file directly from your browser to another.
 * [We Transfer](https://wetransfer.com/): Transfer files of up to 2GB online for free.
 * [Wormhole.app](https://wormhole.app/): Encrypted, peer-to-peer file transfer.
