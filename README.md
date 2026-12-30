@@ -68,6 +68,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## 🎮 Games
 
 * [CheapShark](https://www.cheapshark.com/): Compare the prices of many games across stores.
+* [Lantern Rock](https://7px2p1i27y.brewpage.app/): 3D game where you turn a lighthouse beam to burst the creatures of the fog before they reach your rock. Play one short run, or a voyage where you catch coins and buy a stronger light, towers and walls. Free, no sign-up, no download.
 * [My Abandonware](https://www.myabandonware.com/): Download abandonware games from 1978-2010.
 * [Oldgames Download](https://oldgamesdownload.com/): Archival website with a database of abandonware from the 70s to early 2000s, including Arcade, C64, DOS, PlayStation, Sega, Windows and more.
 * [Phoboslab Ztype](https://zty.pe): Fun spaceship typing game with awesome sound effects.
