@@ -142,6 +142,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Text Smileys Generator](https://lenny-face-generator.textsmilies.com/): Generate "Lenny Faces" for any situation. :)
 * [This person does not exist](https://thispersondoesnotexist.com/): AI generated faces of non-existent people. A new and unique face on every page refresh.
 * [Time Travel Letter](https://timetravelletter.com/): Free, no-account web tool to write a letter to your future self and schedule email delivery for any date up to 10 years away.
+* [Virtual Bongos](https://tonalics.com/play/bongos): Play virtual bongos for free, with follow play along option.
 * [Virtual Handpan](https://idunblue.com/en/tools/handpan/): Play a handpan in the browser with real recordings. Learn a tune, change the scale and download what you play as an MP3. Free, no account.
 * [Where is this?](https://www.where-is-this.com/): Send a picture and have the location it was taken identified.
 * [WowColoring](https://wowcoloring.com/): Free printable coloring pages for kids and adults. 2,000+ PDF sheets across 50+ themes like animals, mandalas, and holidays, no sign-up needed.
