@@ -47,6 +47,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
   * [Guerrila Mail](https://www.guerrillamail.com/inbox)
   * [Mailinator](https://www.mailinator.com)
   * [Shark Lasers](https://sharklasers.com)
+  * [TempInbox](https://tempinbox.dev/)
 
 ## ✍ Dictionaries & Writing
 
