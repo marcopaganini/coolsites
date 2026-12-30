@@ -135,6 +135,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Sound Buttons](https://soundbuttons.cc/): 150,000+ instant sound buttons — meme, game, movie and effect sounds play with one click, no signup. Download MP3s and build your own soundboards.
 * [Text Smileys Generator](https://lenny-face-generator.textsmilies.com/): Generate "Lenny Faces" for any situation. :)
 * [This person does not exist](https://thispersondoesnotexist.com/): AI generated faces of non-existent people. A new and unique face on every page refresh.
+* [Tidbat](https://tidbat.com): Free "Will You Be My Valentine?" link maker delivered by a pink bat, no sign-up.
 * [Time Travel Letter](https://timetravelletter.com/): Free, no-account web tool to write a letter to your future self and schedule email delivery for any date up to 10 years away.
 * [Where is this?](https://www.where-is-this.com/): Send a picture and have the location it was taken identified.
 * [WowColoring](https://wowcoloring.com/): Free printable coloring pages for kids and adults. 2,000+ PDF sheets across 50+ themes like animals, mandalas, and holidays, no sign-up needed.
