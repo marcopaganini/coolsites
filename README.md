@@ -8,6 +8,8 @@ find them again).
 
 👉👉🏻👉🏿 **IMPORTANT**: If you submit a PR, **please consider starring this repository**. I receive an immense amount of PR requests, but few stars. More stars mean more visibility to this repo and to your link.
 
+Before moving on, please be aware that I review every single entry for fit, and **I'm thankful for your submission** even if I don't personally respond to each PR.
+
 There's no hard criteria for inclusion, but keep a few basics in mind:
 
 ✔️  The site should be generally useful and/or cool.</br>
