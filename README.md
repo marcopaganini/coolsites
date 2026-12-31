@@ -133,6 +133,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## 🕶 Just cool and fun
 
 * [Animated Knots](https://www.animatedknots.com): Learn how to tie different knots with clear 3D animations.
+* [BaZi Chart Calculator](https://bazichartcalculator.com/): Free Chinese Four Pillars of Destiny (BaZi) birth chart calculator that computes Year, Month, Day, and Hour pillars, Day Master, and Five Elements balance locally in your browser with optional true solar time adjustment and no sign-up. Freemium: full chart calculation is free; an optional one-time paid upgrade unlocks an extended six-part reading and watermark-free video export.
 * [Futureme](https://www.futureme.org/): Write a letter to the future. Allows you to send your future self an email. Remember what you were thinking a number of years ago and see how your life has been going.
 * [I Am Bored](https://iambored.site/): An interactive web platform designed to help users break out of boredom by teleporting them to a random, curated website.
 * [IQMAXXING](https://iqmaxxing.org/): Free brain training in the browser with no account: dual and quad n-back, memory span, reaction time and Stroop, with your runs charted over time.
