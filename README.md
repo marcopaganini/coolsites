@@ -77,6 +77,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Phoboslab Ztype](https://zty.pe): Fun spaceship typing game with awesome sound effects.
 * [Rungaroo](https://www.rungaroo.com/?utm_source=marcopaganini_coolsites&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission): Free daily word ladder you play in the browser, with a four-letter and a five-letter ladder each day: change one letter at a time to get from the start word to the target, and every step must be a real word.
 * [Solitaire for Seniors](https://solitaireforseniors.com): Free Klondike solitaire and mahjong with large cards and tiles, tap to move, unlimited free Undo and Hint, and no timer. Made for older players. No sign up, no download.
+* [Wonderlings](https://i18n.koudaiclick.com/en.html?lang=en&from=coolidle01): Pixel art idle RPG where you can put a monster and its evolved forms on the same team. Drag a ball to catch monsters, hunt for shinies and climb the tower. Free open beta in desktop and mobile browsers, no sign-up needed.
 
 ## ❤️  Health & Exercise
 
