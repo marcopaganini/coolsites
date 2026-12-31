@@ -165,6 +165,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Just the Recipe](https://www.justtherecipe.com/): Get just the ingredients and instructions for any recipe. No life story, no pop-ups, no email lists.
 * [Knexio](https://knexio.xyz): Free online tools & calculators — AI tools, business calculators, games, formatters, and guides.
 * [Lemon Law Finder](https://lemonlawfinder.com/): Free check of whether your car counts as a lemon under your US state's lemon law, with plain-English guides to every state's law. No sign-up.
+* [Online Genogram Maker](https://onlinegenogrammaker.com/): Browser-based clinical genogram and ecomap editor with standard McGoldrick symbols, 3-generation layouts, and medical/mental-health quadrants. Freemium: drawing, templates, and local browser saves are free with no sign-up; optional paid passes (from $9.90 one-time) unlock watermark-free vector PDF/SVG/2x PNG and Word homework exports.
 * [PdfWord](https://pdfwordtools.pages.dev): 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 * [PWA Directory](https://pwa.directory): Directory of installable Progressive Web Apps, showing offline support and install details for each. Free, no sign up.
 * [Post-Retirement FIRE calculator](https://engaging-data.com/will-money-last-retire-early/): Will your money survive early retirement?
