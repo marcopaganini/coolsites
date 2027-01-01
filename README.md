@@ -169,6 +169,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Lemon Law Finder](https://lemonlawfinder.com/): Free check of whether your car counts as a lemon under your US state's lemon law, with plain-English guides to every state's law. No sign-up.
 * [PdfWord](https://pdfwordtools.pages.dev): 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 * [PWA Directory](https://pwa.directory): Directory of installable Progressive Web Apps, showing offline support and install details for each. Free, no sign up.
+* [Pool Volume Calculator](https://poolvolumecalculator.site/): Free home pool capacity in US gallons, litres, Imperial gallons and m3 by shape and shallow/deep water depth.
 * [Post-Retirement FIRE calculator](https://engaging-data.com/will-money-last-retire-early/): Will your money survive early retirement?
 * [Reverse Audio](https://reverse-audio.com/): Reverse recordings or audio files in the browser, preview at adjustable speed, and download as MP3. Free, no sign-up.
 * [RX Inspector](https://projects.propublica.org/rx-inspector/): Find out where your prescription drugs were made. Also shows code violations on the manufacturing plants.
