@@ -70,6 +70,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 
 ## 🎮 Games
 
+* [Catplay](https://catplay.games/#your-cat): Pet a photo of your own cat with a mouse or finger. Mark a favorite spot and scratch it to see hearts. Free, no account required, and the photo stays in your browser.
 * [CheapShark](https://www.cheapshark.com/): Compare the prices of many games across stores.
 * [Lantern Rock](https://7px2p1i27y.brewpage.app/): 3D game where you turn a lighthouse beam to burst the creatures of the fog before they reach your rock. Play one short run, or a voyage where you catch coins and buy a stronger light, towers and walls. Free, no sign-up, no download.
 * [My Abandonware](https://www.myabandonware.com/): Download abandonware games from 1978-2010.
