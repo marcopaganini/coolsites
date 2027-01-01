@@ -78,6 +78,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Rungaroo](https://www.rungaroo.com/?utm_source=marcopaganini_coolsites&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission): Free daily word ladder you play in the browser, with a four-letter and a five-letter ladder each day: change one letter at a time to get from the start word to the target, and every step must be a real word.
 * [Solitaire for Seniors](https://solitaireforseniors.com): Free Klondike solitaire and mahjong with large cards and tiles, tap to move, unlimited free Undo and Hint, and no timer. Made for older players. No sign up, no download.
 * [Splitpush.io](https://splitpush.io/): A free 2v2 browser MOBA. Invite a friend with a short code, pick a shape and push two lanes to destroy the other team's core. No account or download required.
+* [WordJump](https://wordjump.fun/): Free daily word ladder game: change one letter at a time to climb from the start word to the target word. Daily puzzles, unlimited practice, a word ladder solver and printable worksheets. No sign up, no download.
 
 ## ❤️  Health & Exercise
 
