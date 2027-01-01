@@ -167,6 +167,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Just the Recipe](https://www.justtherecipe.com/): Get just the ingredients and instructions for any recipe. No life story, no pop-ups, no email lists.
 * [Knexio](https://knexio.xyz): Free online tools & calculators — AI tools, business calculators, games, formatters, and guides.
 * [Lemon Law Finder](https://lemonlawfinder.com/): Free check of whether your car counts as a lemon under your US state's lemon law, with plain-English guides to every state's law. No sign-up.
+* [Pascal to Bar Converter](https://pascaltobar.online/): Convert pascals to bar (1 bar = 100,000 Pa) and related pressure units, with engineering reference tables. Completely free, no registration.
 * [PdfWord](https://pdfwordtools.pages.dev): 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 * [PWA Directory](https://pwa.directory): Directory of installable Progressive Web Apps, showing offline support and install details for each. Free, no sign up.
 * [Post-Retirement FIRE calculator](https://engaging-data.com/will-money-last-retire-early/): Will your money survive early retirement?
