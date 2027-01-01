@@ -96,6 +96,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
   * [Unsplash](https://unsplash.com/)
 * Image converters and utilities
   * [BigJPG](https://bigjpg.com/): Use AI to increase the size of your images.
+  * [ExactGIF](https://exactgif.com/): Turn a video into a GIF under a file size limit you set, with optional locks for width and frame rate. Free, no registration or upload required.
   * [FujinAI Image Compressor](https://www.fujindeai.com/tools/compress-image): Compress JPG, PNG and WebP in the browser with adjustable quality and maximum width. Free, with no signup or file upload for compression.
   * [LocalFileKit](https://www.getlocalfilekit.com/): Free image, PDF, audio and video tools (compress, resize, convert, merge, split, video to GIF) that run in your browser. Files stay on your device, nothing is uploaded, no sign-up.
   * [Online PNG Tools](https://onlinepngtools.com/): Large number of tools to manipulate your PNGs online.
