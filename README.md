@@ -75,6 +75,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [My Abandonware](https://www.myabandonware.com/): Download abandonware games from 1978-2010.
 * [Oldgames Download](https://oldgamesdownload.com/): Archival website with a database of abandonware from the 70s to early 2000s, including Arcade, C64, DOS, PlayStation, Sega, Windows and more.
 * [Phoboslab Ztype](https://zty.pe): Fun spaceship typing game with awesome sound effects.
+* [Rank Everything](https://settlenothing.com/): Browser game that puts two unrelated things side by side (a hot dog or Thomas Jefferson?) and asks which is better. Every pick moves both in one live crowd ranking of about 7,400 things. Free, with 20 picks before sign-in.
 * [Rungaroo](https://www.rungaroo.com/?utm_source=marcopaganini_coolsites&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission): Free daily word ladder you play in the browser, with a four-letter and a five-letter ladder each day: change one letter at a time to get from the start word to the target, and every step must be a real word.
 * [Solitaire for Seniors](https://solitaireforseniors.com): Free Klondike solitaire and mahjong with large cards and tiles, tap to move, unlimited free Undo and Hint, and no timer. Made for older players. No sign up, no download.
 * [Splitpush.io](https://splitpush.io/): A free 2v2 browser MOBA. Invite a friend with a short code, pick a shape and push two lanes to destroy the other team's core. No account or download required.
