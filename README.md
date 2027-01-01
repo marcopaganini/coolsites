@@ -123,6 +123,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Namechk](https://namechk.com): For a given name, check multiple domains and social media username presence. Useful when choosing site and product names.
 * [PDF Escape](https://www.pdfescape.com): Free PDF editor and form filler. No need to print and fill PDFs by hand.
 * [Privnote](https://privnote.com/): Send notes that will self-destruct after being read.
+* [Scanify](https://scanify.to/): Check if a link or a file is safe before you open it. Freemium: one scan a day without registration, files up to 100 MB. Unlimited scans and bigger files are paid.
 * [Terms of Service, Didn't Read](https://tosdr.org/): Provides a human readable summary of various terms of service and ranks them for privacy.
 * [ToolHQ](https://thetoolhq.com): Free calculators, converters, and PDF, image and text tools. No sign-up.
 * [UtilsNow](https://utilsnow.com): 360+ free tools for PDFs, images, text and code. No registration needed.
