@@ -178,6 +178,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [SpeakerEject Surround Sound Test](https://speakereject.com/surround-sound-test/): Free 5.1 and 7.1 speaker channel test files with spoken labels and reference tones. No sign-up.
 * [Still Tasty](https://stilltasty.com/): How long will your favorite food or beverage stay safe and tasty?
 * [Supercook](https://www.supercook.com): Helps you figure out dinner based on what you already have in the house.
+* [The enshittification index](https://enshittification.peng.ly/): Tracks how things are getting worse and provides some tools to track the cost of subscriptions.
 * [This to that](http://thistothat.com/): Shows you what glue to use to stick anything to anything.
 * [WTF Should I make for dinner](http://www.whatthefuckshouldimakefordinner.com/): Tell the site what you have and see a list of possible recipes.
 * [Web Apps Directory](https://webapps.directory): Curated directory of web apps that run in the browser: design and dev tools, editors, converters and games. Free, no sign up.
