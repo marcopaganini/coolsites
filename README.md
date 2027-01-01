@@ -147,6 +147,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [Text Smileys Generator](https://lenny-face-generator.textsmilies.com/): Generate "Lenny Faces" for any situation. :)
 * [This person does not exist](https://thispersondoesnotexist.com/): AI generated faces of non-existent people. A new and unique face on every page refresh.
 * [Time Travel Letter](https://timetravelletter.com/): Free, no-account web tool to write a letter to your future self and schedule email delivery for any date up to 10 years away.
+* [VentNow](https://ventnow.top/): Free virtual rage room in the browser with 50 tactile physics smash and fidget toys (Pop It, bubble wrap, jammed printer smash, mirror shatter, hydraulic press) — zero signup.
 * [Virtual Bongos](https://tonalics.com/play/bongos): Play virtual bongos for free, with follow play along option.
 * [Virtual Handpan](https://idunblue.com/en/tools/handpan/): Play a handpan in the browser with real recordings. Learn a tune, change the scale and download what you play as an MP3. Free, no account.
 * [Watched!](https://www.watched.earth): See every satellite that passed over any location, plus actual images they took.
