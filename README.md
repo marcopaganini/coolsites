@@ -186,6 +186,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 * [This to that](http://thistothat.com/): Shows you what glue to use to stick anything to anything.
 * [WTF Should I make for dinner](http://www.whatthefuckshouldimakefordinner.com/): Tell the site what you have and see a list of possible recipes.
 * [Web Apps Directory](https://webapps.directory): Curated directory of web apps that run in the browser: design and dev tools, editors, converters and games. Free, no sign up.
+* [YesToolbox](https://yestoolbox.com/): Make an ID photo and lay it out on photo paper, blur a face, sign or unlock a PDF, or check a used laptop for dead pixels and broken keys. 70+ browser tools in 34 languages. Free, no sign-up, and PDFs and photos stay on your device.
 * [Zetrenoid](https://zetrenoid.com/): Free browser tools for CSV, Excel, Parquet and SQLite files. No sign up, and files stay on your device.
 
 ## 💰 Shopping and Deals
