@@ -113,6 +113,7 @@ Make sure to ⭐ [star the repo on github](https://github.com/marcopaganini/cool
 ## 🌐 Internet Life
 
 * [12ft](https://12ft.io): Bypass paywalls and removes ads from webpages.  Nothing to install, just copy and paste the link.
+* [12happy Down Checker](https://www.12hpy.com/tools/website-down-checker): Check whether a website is down for everyone or just you, from three locations (New York, Amsterdam and Tel Aviv) at once, with the status code and response time for each. Completely free, no registration.
 * [CECO PDF](https://cecopdf.com/): Fix a wrong word in a PDF or a scan in the document's own font; every page is compared afterwards so nothing else changes. Also merges, splits, compresses and converts. Every tool is free for now; downloading asks for a confirmed email address (paid plans exist but are paused).
 * [Console Living Room](https://archive.org/details/consolelivingroom): Play many classic arcade games directly from your web browser.
 * [Down Detector](https://downdetector.com): Is a website/service down for everybody or just for you?
